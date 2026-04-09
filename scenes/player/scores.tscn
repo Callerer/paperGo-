@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dtakfqtildw0l"]
+
+[ext_resource type="Script" uid="uid://cvn6pf0ubwo4c" path="res://scenes/player/scores.gd" id="1_hxpys"]
+
+[node name="Score" type="Label" unique_id=1834741477]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+script = ExtResource("1_hxpys")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1034962453]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 4.0
+offset_right = 33.0
+offset_bottom = 20.0
