@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bpavama1bm8tk"]
+
+[ext_resource type="Texture2D" uid="uid://bui2m0b4x2d56" path="res://assets/coin.png" id="1_gj21p"]
+[ext_resource type="Script" uid="uid://cj3i8u2ntx8j8" path="res://scenes/player/clue.gd" id="1_jyg3v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jyg3v"]
+radius = 7.0
+
+[node name="clue" type="Area2D" unique_id=46075887]
+script = ExtResource("1_jyg3v")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=85079150]
+texture = ExtResource("1_gj21p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=762827482]
+shape = SubResource("CircleShape2D_jyg3v")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="collected" from="." to="." method="_on_collected"]

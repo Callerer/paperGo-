@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
    
-const SPEED = 250.0
+const SPEED =  450.0
 const JUMP_VELOCITY = -400.0
 #mcmcmvmvmv
 
@@ -27,9 +27,10 @@ func _ready() -> void:
 		add_child(score_label)
 		score_labels.append(score_label)
 
-
-
-
+func increase_score():
+	for label in score_labels:
+			label.val += 1
+			label.text = str(label.val)
 #nmnmmmccc
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
