@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dp53kbpeqiqjf"]
+
+[ext_resource type="Script" uid="uid://c4cy3vt4ilcvn" path="res://mainmenu.gd" id="1_cmhrf"]
+
+[node name="Mainmenu" type="Node" unique_id=205374497]
+script = ExtResource("1_cmhrf")
+
+[node name="Button" type="Button" parent="." unique_id=2134075572]
+offset_left = 416.0
+offset_top = 367.0
+offset_right = 726.0
+offset_bottom = 481.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 52
+text = "Vamos!"
+
+[node name="Label" type="Label" parent="." unique_id=1637739322]
+offset_left = 330.0
+offset_top = 83.0
+offset_right = 858.0
+offset_bottom = 246.0
+theme_override_font_sizes/font_size = 119
+text = "PaperGo!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

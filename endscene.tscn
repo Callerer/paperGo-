@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bdrev3sygmx66"]
+
+[node name="endscene" type="Node" unique_id=269142710]
+
+[node name="Label" type="Label" parent="." unique_id=375548189]
+offset_right = 1161.0
+offset_bottom = 651.0
+theme_override_font_sizes/font_size = 45
+text = "That's....me."
+horizontal_alignment = 1
+vertical_alignment = 1
