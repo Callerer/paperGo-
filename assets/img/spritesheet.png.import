@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bui2m0b4x2d56"
-path="res://.godot/imported/coin.png-f04b9cd408b88aba3ab0966b4da32df0.ctex"
+uid="uid://dawgfenspw3qv"
+path="res://.godot/imported/spritesheet.png-638639d7b87878f111f272adbe05e1a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/coin.png"
-dest_files=["res://.godot/imported/coin.png-f04b9cd408b88aba3ab0966b4da32df0.ctex"]
+source_file="res://assets/img/spritesheet.png"
+dest_files=["res://.godot/imported/spritesheet.png-638639d7b87878f111f272adbe05e1a0.ctex"]
 
 [params]
 

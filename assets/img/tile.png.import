@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfvb3wsxa350o"
-path="res://.godot/imported/rightflag.png-c8d3c9ddb332eb3cb860f7868914b56b.ctex"
+uid="uid://gj1iqjb1mru2"
+path="res://.godot/imported/tile.png-24cfcb28355c81e04246491151293f70.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/rightflag.png"
-dest_files=["res://.godot/imported/rightflag.png-c8d3c9ddb332eb3cb860f7868914b56b.ctex"]
+source_file="res://assets/img/tile.png"
+dest_files=["res://.godot/imported/tile.png-24cfcb28355c81e04246491151293f70.ctex"]
 
 [params]
 

@@ -5,7 +5,7 @@ const SPEED =  450.0
 const JUMP_VELOCITY = -400.0
 
 const scorescene = preload("res://scenes/player/scores.tscn")
-const icon1 = preload("res://assets/coin.png")
+const icon1 = preload("res://assets/img/coin.png")
 
 var scores = [
 	["clues","0",icon1,Vector2(0,-40)]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6kp7eqj7ia1m"
-path="res://.godot/imported/sprite1.png-7e469a4e8fed8addaf4d580650c98adb.ctex"
+uid="uid://dlan3b7cw5wd3"
+path="res://.godot/imported/downleftflag.png-5004f7a11252db713ae9c19926dd8dc8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprite1.png"
-dest_files=["res://.godot/imported/sprite1.png-7e469a4e8fed8addaf4d580650c98adb.ctex"]
+source_file="res://assets/img/downleftflag.png"
+dest_files=["res://.godot/imported/downleftflag.png-5004f7a11252db713ae9c19926dd8dc8.ctex"]
 
 [params]
 
