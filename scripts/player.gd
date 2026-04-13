@@ -7,11 +7,11 @@ const JUMP_VELOCITY = -400.0
 const scorescene = preload("res://scenes/player/scores.tscn")
 const icon1 = preload("res://assets/img/coin.png")
 
+var score_labels = []
+
 var scores = [
 	["clues","0",icon1,Vector2(0,-40)]
 ]
-
-var score_labels = []
 
 func _ready() -> void:
 	for score in scores:
@@ -25,9 +25,11 @@ func _ready() -> void:
 		
 		add_child(score_label)
 		score_labels.append(score_label)
+		Globals.score_labels.append(score_label)
+		print(score_labels)
 
 func increase_score():
-	for label in score_labels:
+	for label in Globals.score_labels:
 			label.val += 1
 			label.text = str(label.val)
 

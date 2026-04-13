@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://bdrev3sygmx66"]
 
 [ext_resource type="Texture2D" uid="uid://dawgfenspw3qv" path="res://assets/img/spritesheet.png" id="1_2sl72"]
-[ext_resource type="Script" uid="uid://d35h6b6e1xqax" path="res://endscene.gd" id="1_bdik3"]
 [ext_resource type="AudioStream" uid="uid://q1flrvjfiimj" path="res://assets/music/end-music.mp3" id="4_rl6ps"]
 
 [sub_resource type="FontFile" id="FontFile_rl6ps"]
@@ -141,12 +140,12 @@ cache/0/22/0/underline_thickness = 0.0
 cache/0/22/0/scale = 1.0
 
 [node name="endscene" type="Node" unique_id=269142710]
-script = ExtResource("1_bdik3")
 
 [node name="Label" type="Label" parent="." unique_id=375548189]
 offset_right = 1161.0
 offset_bottom = 651.0
 mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.06469653, 0.06469653, 0.06469653, 1)
 theme_override_fonts/font = SubResource("FontFile_rl6ps")
 theme_override_font_sizes/font_size = 24
 text = "
@@ -158,19 +157,11 @@ vertical_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="Label" unique_id=77369236]
 layout_mode = 0
-offset_left = 331.0
-offset_top = 89.0
-offset_right = 864.0
-offset_bottom = 325.0
+offset_left = 343.0
+offset_top = 155.0
+offset_right = 781.0
+offset_bottom = 358.0
 texture = ExtResource("1_2sl72")
-
-[node name="Button" type="Button" parent="." unique_id=1344264538]
-offset_left = 535.0
-offset_top = 558.0
-offset_right = 637.0
-offset_bottom = 594.0
-mouse_default_cursor_shape = 2
-text = "Play again"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1803805855]
 stream = ExtResource("4_rl6ps")
@@ -186,5 +177,3 @@ theme_override_colors/font_color = Color(0.23753929, 0.23753908, 0.23753911, 1)
 text = "[Coming soon..]"
 horizontal_alignment = 1
 vertical_alignment = 1
-
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

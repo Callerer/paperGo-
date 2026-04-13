@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://c3nopyi8prv8x"]
 
-[ext_resource type="Texture2D" uid="uid://dftsba50vq3oa" path="res://assets/door.png" id="1_hhgl3"]
+[ext_resource type="Texture2D" uid="uid://dftsba50vq3oa" path="res://assets/img/door.png" id="1_hhgl3"]
 [ext_resource type="Script" uid="uid://cdvv678kw4uvo" path="res://scenes/player/door.gd" id="1_uj0hy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uj0hy"]
@@ -74,6 +74,7 @@ texture = ExtResource("1_hhgl3")
 7:7/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_pfwb2"]
+physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_abigw")
 
 [node name="door" type="Area2D" unique_id=2018032812]
@@ -86,5 +87,15 @@ shape = SubResource("RectangleShape2D_uj0hy")
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1721487926]
 tile_map_data = PackedByteArray("AAAFAAIAAAAAAAAAAAAFAAMAAAAAAAEAAAAFAAQAAAAAAAIAAAAFAAUAAAAAAAMAAAAFAAYAAAAAAAQAAAAFAAcAAAAAAAUAAAAFAAgAAAAAAAYAAAAFAAkAAAAAAAcAAAAGAAIAAAABAAAAAAAGAAMAAAABAAEAAAAGAAQAAAABAAIAAAAGAAUAAAABAAMAAAAGAAYAAAABAAQAAAAGAAcAAAABAAUAAAAGAAgAAAABAAYAAAAGAAkAAAABAAcAAAAHAAIAAAACAAAAAAAHAAMAAAACAAEAAAAHAAQAAAACAAIAAAAHAAUAAAACAAMAAAAHAAYAAAACAAQAAAAHAAcAAAACAAUAAAAHAAgAAAACAAYAAAAHAAkAAAACAAcAAAAIAAIAAAADAAAAAAAIAAMAAAADAAEAAAAIAAQAAAADAAIAAAAIAAUAAAADAAMAAAAIAAYAAAADAAQAAAAIAAcAAAADAAUAAAAIAAgAAAADAAYAAAAIAAkAAAADAAcAAAAJAAIAAAAEAAAAAAAJAAMAAAAEAAEAAAAJAAQAAAAEAAIAAAAJAAUAAAAEAAMAAAAJAAYAAAAEAAQAAAAJAAcAAAAEAAUAAAAJAAgAAAAEAAYAAAAJAAkAAAAEAAcAAAAKAAIAAAAFAAAAAAAKAAMAAAAFAAEAAAAKAAQAAAAFAAIAAAAKAAUAAAAFAAMAAAAKAAYAAAAFAAQAAAAKAAcAAAAFAAUAAAAKAAgAAAAFAAYAAAAKAAkAAAAFAAcAAAALAAIAAAAGAAAAAAALAAMAAAAGAAEAAAALAAQAAAAGAAIAAAALAAUAAAAGAAMAAAALAAYAAAAGAAQAAAALAAcAAAAGAAUAAAALAAgAAAAGAAYAAAALAAkAAAAGAAcAAAAMAAIAAAAHAAAAAAAMAAMAAAAHAAEAAAAMAAQAAAAHAAIAAAAMAAUAAAAHAAMAAAAMAAYAAAAHAAQAAAAMAAcAAAAHAAUAAAAMAAgAAAAHAAYAAAAMAAkAAAAHAAcAAAA=")
 tile_set = SubResource("TileSet_pfwb2")
+
+[node name="TakeClues" type="Label" parent="." unique_id=1614415962]
+offset_left = -77.0
+offset_top = 44.0
+offset_right = 82.0
+offset_bottom = 111.0
+theme_override_colors/font_color = Color(0.025363795, 0.025363805, 0.02536378, 1)
+text = "Collect all 3 clues"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

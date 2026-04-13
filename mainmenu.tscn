@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dp53kbpeqiqjf"]
 
 [ext_resource type="Script" uid="uid://c4cy3vt4ilcvn" path="res://mainmenu.gd" id="1_cmhrf"]
+[ext_resource type="Texture2D" uid="uid://6kp7eqj7ia1m" path="res://assets/img/sprite1.png" id="2_d2nv2"]
 
 [node name="mainmenu" type="Node" unique_id=205374497]
 script = ExtResource("1_cmhrf")
@@ -15,13 +16,22 @@ theme_override_font_sizes/font_size = 52
 text = "Vamos!"
 
 [node name="Label" type="Label" parent="." unique_id=1637739322]
-offset_left = 330.0
-offset_top = 83.0
-offset_right = 858.0
-offset_bottom = 246.0
-theme_override_font_sizes/font_size = 119
+offset_left = 194.0
+offset_top = 49.0
+offset_right = 1081.0
+offset_bottom = 322.0
+theme_override_font_sizes/font_size = 200
 text = "PaperGo!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Label" unique_id=749888235]
+layout_mode = 0
+offset_left = 680.0
+offset_top = 155.00003
+offset_right = 808.0
+offset_bottom = 283.00003
+rotation = -0.77318084
+texture = ExtResource("2_d2nv2")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

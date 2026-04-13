@@ -17,6 +17,11 @@ config/features=PackedStringArray("4.6", "GL Compatibility")
 [autoload]
 
 Transitionscreen="*uid://bja1kdj3mjac7"
+Globals="*uid://bubischs67y67"
+
+[display]
+
+window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
